@@ -1,8 +1,55 @@
-# Neon Pac VR
+# Neon Picross VR
 
-A neon-styled Pac-Man arcade game built with [IWSDK](https://iwsdk.dev) for WebXR. Play in VR or in your browser.
+A nonogram (picture logic) puzzle game built with [IWSDK](https://iwsdk.dev) — playable in VR and in the browser.
 
-**[Play Now](https://ellyz2426.github.io/neon-pac/)**
+## Play
+
+**[Play Now](https://ellyz2426.github.io/neon-picross/)**
+
+## Features
+
+- **20 handcrafted puzzles** — 10 easy (5x5) and 10 standard (10x10)
+- **7 game modes** — Classic, Timed, Zen, Speed, Challenge, Daily, Endless
+- **Full PanelUI** — 17 spatial panels for menus, HUD, clues, achievements, stats, settings
+- **40 achievements** — progression tracking with XP and leveling
+- **8 skins & 5 themes** — unlock and customize your grid and environment
+- **Combo system** — chain correct fills for score multipliers
+- **Seeded daily challenge** — same puzzle for everyone each day
+- **Procedural audio** — synthesized fill, mark, error, combo, and solve sounds
+- **Holodeck environment** — neon grid floor, ambient particles, fog
+
+## Controls
+
+### VR
+- **Trigger** — Fill cell
+- **Grip** — Mark cell (X)
+- **B Button** — Pause / Resume
+
+### Browser
+- **Left Click** — Fill cell
+- **Right Click** — Mark cell (X)
+- **ESC / P** — Pause / Resume
+- **H** — Use hint
+- **R** — Rematch (game over screen)
+- **M** — Return to menu (game over screen)
+
+## Tech
+
+- **IWSDK** v0.4.1 — Immersive Web SDK
+- **1,554 lines** TypeScript
+- **17 PanelUI panels** (uikitml)
+- Zero HTML DOM game UI
+
+## Development
+
+```bash
+npm install
+npx iwsdk dev up    # or: npx vite
+```
+
+## License
+
+MIT
 
 ## Gameplay
 
