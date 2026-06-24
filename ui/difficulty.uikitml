@@ -1,0 +1,6 @@
+<container flexDirection="column" alignItems="center" gap="14" padding="20" backgroundColor="#0a0a1a" borderRadius="8" width="280">
+  <text fontSize="22" fontWeight="bold" color="#00ffff">GRID SIZE</text>
+  <text name="btn-easy" fontSize="16" color="#33ff33" backgroundColor="#003300" padding="10" borderRadius="4" width="200" textAlign="center" cursor="pointer">Easy (5x5)</text>
+  <text name="btn-medium" fontSize="16" color="#ffaa00" backgroundColor="#332200" padding="10" borderRadius="4" width="200" textAlign="center" cursor="pointer">Medium (10x10)</text>
+  <text name="btn-back-diff" fontSize="12" color="#888888" backgroundColor="#1a1a1a" padding="6" borderRadius="4" width="120" textAlign="center" cursor="pointer">BACK</text>
+</container>

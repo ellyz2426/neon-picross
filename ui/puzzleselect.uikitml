@@ -1,0 +1,15 @@
+<container flexDirection="column" alignItems="center" gap="6" padding="16" backgroundColor="#0a0a1a" borderRadius="8" width="300">
+  <text fontSize="18" fontWeight="bold" color="#00ffff">SELECT PUZZLE</text>
+  <text name="page-info" fontSize="10" color="#888888">Page 1</text>
+  <text name="btn-puz-0" fontSize="12" color="#00ddcc" backgroundColor="#002233" padding="5" borderRadius="3" width="260" cursor="pointer">[ ] Puzzle 1</text>
+  <text name="btn-puz-1" fontSize="12" color="#00ddcc" backgroundColor="#002233" padding="5" borderRadius="3" width="260" cursor="pointer">[ ] Puzzle 2</text>
+  <text name="btn-puz-2" fontSize="12" color="#00ddcc" backgroundColor="#002233" padding="5" borderRadius="3" width="260" cursor="pointer">[ ] Puzzle 3</text>
+  <text name="btn-puz-3" fontSize="12" color="#00ddcc" backgroundColor="#002233" padding="5" borderRadius="3" width="260" cursor="pointer">[ ] Puzzle 4</text>
+  <text name="btn-puz-4" fontSize="12" color="#00ddcc" backgroundColor="#002233" padding="5" borderRadius="3" width="260" cursor="pointer">[ ] Puzzle 5</text>
+  <text name="btn-puz-5" fontSize="12" color="#00ddcc" backgroundColor="#002233" padding="5" borderRadius="3" width="260" cursor="pointer">[ ] Puzzle 6</text>
+  <text name="btn-puz-6" fontSize="12" color="#00ddcc" backgroundColor="#002233" padding="5" borderRadius="3" width="260" cursor="pointer">[ ] Puzzle 7</text>
+  <text name="btn-puz-7" fontSize="12" color="#00ddcc" backgroundColor="#002233" padding="5" borderRadius="3" width="260" cursor="pointer">[ ] Puzzle 8</text>
+  <text name="btn-puz-8" fontSize="12" color="#00ddcc" backgroundColor="#002233" padding="5" borderRadius="3" width="260" cursor="pointer">[ ] Puzzle 9</text>
+  <text name="btn-puz-9" fontSize="12" color="#00ddcc" backgroundColor="#002233" padding="5" borderRadius="3" width="260" cursor="pointer">[ ] Puzzle 10</text>
+  <text name="btn-back-puz" fontSize="12" color="#888888" backgroundColor="#1a1a1a" padding="6" borderRadius="3" width="120" textAlign="center" cursor="pointer">BACK</text>
+</container>

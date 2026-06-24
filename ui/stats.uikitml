@@ -1,0 +1,14 @@
+<container flexDirection="column" alignItems="center" gap="6" padding="16" backgroundColor="#0a0a1a" borderRadius="8" width="300">
+  <text fontSize="18" fontWeight="bold" color="#00ffff">CAREER STATS</text>
+  <text name="stat-0" fontSize="11" color="#aaddcc">Games Played: 0</text>
+  <text name="stat-1" fontSize="11" color="#aaddcc">Puzzles Solved: 0</text>
+  <text name="stat-2" fontSize="11" color="#aaddcc">Perfect Solves: 0</text>
+  <text name="stat-3" fontSize="11" color="#aaddcc">Best Score: 0</text>
+  <text name="stat-4" fontSize="11" color="#aaddcc">Total Cells: 0</text>
+  <text name="stat-5" fontSize="11" color="#aaddcc">Best Combo: 0</text>
+  <text name="stat-6" fontSize="11" color="#aaddcc">Fastest Solve: --</text>
+  <text name="stat-7" fontSize="11" color="#aaddcc">Play Time: 0:00</text>
+  <text name="stat-8" fontSize="11" color="#aaddcc">Daily Streak: 0</text>
+  <text name="stat-9" fontSize="11" color="#aaddcc">Level: 1</text>
+  <text name="btn-back-stats" fontSize="12" color="#888888" backgroundColor="#1a1a1a" padding="6" borderRadius="4" width="120" textAlign="center" cursor="pointer">BACK</text>
+</container>

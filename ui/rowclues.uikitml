@@ -1,0 +1,12 @@
+<container flexDirection="column" gap="0" padding="4" backgroundColor="#0a0a1aAA" borderRadius="4">
+  <text name="r0" fontSize="11" color="#00dddd" textAlign="right" width="80" height="7">0</text>
+  <text name="r1" fontSize="11" color="#00dddd" textAlign="right" width="80" height="7">0</text>
+  <text name="r2" fontSize="11" color="#00dddd" textAlign="right" width="80" height="7">0</text>
+  <text name="r3" fontSize="11" color="#00dddd" textAlign="right" width="80" height="7">0</text>
+  <text name="r4" fontSize="11" color="#00dddd" textAlign="right" width="80" height="7">0</text>
+  <text name="r5" fontSize="11" color="#00dddd" textAlign="right" width="80" height="7">0</text>
+  <text name="r6" fontSize="11" color="#00dddd" textAlign="right" width="80" height="7">0</text>
+  <text name="r7" fontSize="11" color="#00dddd" textAlign="right" width="80" height="7">0</text>
+  <text name="r8" fontSize="11" color="#00dddd" textAlign="right" width="80" height="7">0</text>
+  <text name="r9" fontSize="11" color="#00dddd" textAlign="right" width="80" height="7">0</text>
+</container>

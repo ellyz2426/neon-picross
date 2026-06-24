@@ -1,0 +1,11 @@
+<container flexDirection="column" alignItems="center" gap="10" padding="20" backgroundColor="#0a0a1a" borderRadius="8" width="300">
+  <text fontSize="22" fontWeight="bold" color="#00ffff">SELECT MODE</text>
+  <text name="btn-campaign" fontSize="14" color="#00ffcc" backgroundColor="#003322" padding="6" borderRadius="4" width="220" textAlign="center" cursor="pointer">Campaign</text>
+  <text name="btn-freeplay" fontSize="14" color="#00ccff" backgroundColor="#002233" padding="6" borderRadius="4" width="220" textAlign="center" cursor="pointer">Free Play</text>
+  <text name="btn-timed" fontSize="14" color="#ff8800" backgroundColor="#332200" padding="6" borderRadius="4" width="220" textAlign="center" cursor="pointer">Timed</text>
+  <text name="btn-zen" fontSize="14" color="#88ff88" backgroundColor="#113311" padding="6" borderRadius="4" width="220" textAlign="center" cursor="pointer">Zen</text>
+  <text name="btn-daily" fontSize="14" color="#ffcc00" backgroundColor="#332200" padding="6" borderRadius="4" width="220" textAlign="center" cursor="pointer">Daily Challenge</text>
+  <text name="btn-practice" fontSize="14" color="#aaddff" backgroundColor="#112233" padding="6" borderRadius="4" width="220" textAlign="center" cursor="pointer">Practice</text>
+  <text name="btn-speedrun" fontSize="14" color="#ff5555" backgroundColor="#331111" padding="6" borderRadius="4" width="220" textAlign="center" cursor="pointer">Speed Run</text>
+  <text name="btn-back-mode" fontSize="12" color="#888888" backgroundColor="#1a1a1a" padding="6" borderRadius="4" width="120" textAlign="center" cursor="pointer">BACK</text>
+</container>

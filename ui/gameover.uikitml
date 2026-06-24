@@ -1,0 +1,15 @@
+<container flexDirection="column" alignItems="center" gap="8" padding="20" backgroundColor="#0a0a1a" borderRadius="8" width="300">
+  <text name="result-title" fontSize="24" fontWeight="bold" color="#00ffff">SOLVED!</text>
+  <text name="result-stars" fontSize="18" color="#ffcc00">* * *</text>
+  <text name="result-puzzle" fontSize="14" color="#aaddff">Puzzle</text>
+  <text name="result-score" fontSize="16" color="#33ff33" fontWeight="bold">Score: 0</text>
+  <text name="result-time" fontSize="12" color="#00ddcc">Time: 0:00</text>
+  <text name="result-mistakes" fontSize="12" color="#ff8888">Mistakes: 0</text>
+  <text name="result-combo" fontSize="12" color="#ffaa00">Best Combo: 0</text>
+  <text name="result-hints" fontSize="12" color="#888888">Hints: 0</text>
+  <container flexDirection="row" gap="12">
+    <text name="btn-rematch" fontSize="14" color="#00ffcc" backgroundColor="#003322" padding="8" borderRadius="4" cursor="pointer">RETRY</text>
+    <text name="btn-next" fontSize="14" color="#00ccff" backgroundColor="#002233" padding="8" borderRadius="4" cursor="pointer">NEXT</text>
+    <text name="btn-menu" fontSize="14" color="#888888" backgroundColor="#1a1a1a" padding="8" borderRadius="4" cursor="pointer">MENU</text>
+  </container>
+</container>

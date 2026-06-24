@@ -1,0 +1,12 @@
+<container flexDirection="column" alignItems="center" gap="12" padding="20" backgroundColor="#0a0a1a" borderRadius="8" width="300">
+  <text name="title" fontSize="28" fontWeight="bold" color="#00ffff">NEON PICROSS</text>
+  <text fontSize="12" color="#448888">-- Nonogram Puzzle --</text>
+  <text name="level-text" fontSize="11" color="#33aaaa">Level 1</text>
+  <text name="btn-play" fontSize="16" color="#00ffff" backgroundColor="#003344" padding="8" borderRadius="4" width="220" textAlign="center" cursor="pointer">PLAY</text>
+  <text name="btn-scores" fontSize="14" color="#00ddcc" backgroundColor="#002233" padding="6" borderRadius="4" width="220" textAlign="center" cursor="pointer">LEADERBOARD</text>
+  <text name="btn-achievements" fontSize="14" color="#00ddcc" backgroundColor="#002233" padding="6" borderRadius="4" width="220" textAlign="center" cursor="pointer">ACHIEVEMENTS</text>
+  <text name="btn-stats" fontSize="14" color="#00ddcc" backgroundColor="#002233" padding="6" borderRadius="4" width="220" textAlign="center" cursor="pointer">STATS</text>
+  <text name="btn-skins" fontSize="14" color="#ffaa00" backgroundColor="#332200" padding="6" borderRadius="4" width="220" textAlign="center" cursor="pointer">CELL SKINS</text>
+  <text name="btn-settings" fontSize="14" color="#aaaacc" backgroundColor="#1a1a2a" padding="6" borderRadius="4" width="220" textAlign="center" cursor="pointer">SETTINGS</text>
+  <text name="btn-help" fontSize="14" color="#aaaacc" backgroundColor="#1a1a2a" padding="6" borderRadius="4" width="220" textAlign="center" cursor="pointer">HELP</text>
+</container>

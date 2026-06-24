@@ -1,0 +1,12 @@
+<container flexDirection="column" alignItems="center" gap="6" padding="16" backgroundColor="#0a0a1a" borderRadius="8" width="300">
+  <text fontSize="18" fontWeight="bold" color="#00ffff">CELL SKINS</text>
+  <text name="skin-0" fontSize="11" color="#00ffff" backgroundColor="#002233" padding="5" borderRadius="3" width="240" cursor="pointer">Neon Cyan [ON]</text>
+  <text name="skin-1" fontSize="11" color="#ff6600" backgroundColor="#221100" padding="5" borderRadius="3" width="240" cursor="pointer">Solar Flare</text>
+  <text name="skin-2" fontSize="11" color="#ff33aa" backgroundColor="#220011" padding="5" borderRadius="3" width="240" cursor="pointer">Plasma Pink</text>
+  <text name="skin-3" fontSize="11" color="#3388ff" backgroundColor="#001122" padding="5" borderRadius="3" width="240" cursor="pointer">Frost Blue</text>
+  <text name="skin-4" fontSize="11" color="#33ff33" backgroundColor="#002200" padding="5" borderRadius="3" width="240" cursor="pointer">Toxic Green</text>
+  <text name="skin-5" fontSize="11" color="#ffcc00" backgroundColor="#222200" padding="5" borderRadius="3" width="240" cursor="pointer">Royal Gold</text>
+  <text name="skin-6" fontSize="11" color="#aa33ff" backgroundColor="#110022" padding="5" borderRadius="3" width="240" cursor="pointer">Void Purple</text>
+  <text name="skin-7" fontSize="11" color="#ff2222" backgroundColor="#220000" padding="5" borderRadius="3" width="240" cursor="pointer">Inferno Red</text>
+  <text name="btn-back-skins" fontSize="12" color="#888888" backgroundColor="#1a1a1a" padding="6" borderRadius="4" width="120" textAlign="center" cursor="pointer">BACK</text>
+</container>

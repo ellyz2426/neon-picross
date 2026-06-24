@@ -1,0 +1,12 @@
+<container flexDirection="row" gap="0" padding="4" backgroundColor="#0a0a1aAA" borderRadius="4">
+  <text name="c0" fontSize="10" color="#00dddd" textAlign="center" width="7" height="60">0</text>
+  <text name="c1" fontSize="10" color="#00dddd" textAlign="center" width="7" height="60">0</text>
+  <text name="c2" fontSize="10" color="#00dddd" textAlign="center" width="7" height="60">0</text>
+  <text name="c3" fontSize="10" color="#00dddd" textAlign="center" width="7" height="60">0</text>
+  <text name="c4" fontSize="10" color="#00dddd" textAlign="center" width="7" height="60">0</text>
+  <text name="c5" fontSize="10" color="#00dddd" textAlign="center" width="7" height="60">0</text>
+  <text name="c6" fontSize="10" color="#00dddd" textAlign="center" width="7" height="60">0</text>
+  <text name="c7" fontSize="10" color="#00dddd" textAlign="center" width="7" height="60">0</text>
+  <text name="c8" fontSize="10" color="#00dddd" textAlign="center" width="7" height="60">0</text>
+  <text name="c9" fontSize="10" color="#00dddd" textAlign="center" width="7" height="60">0</text>
+</container>

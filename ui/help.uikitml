@@ -1,0 +1,26 @@
+<container flexDirection="column" alignItems="center" gap="8" padding="16" backgroundColor="#0a0a1a" borderRadius="8" width="320">
+  <text fontSize="18" fontWeight="bold" color="#00ffff">HOW TO PLAY</text>
+  <text fontSize="11" color="#aaddcc">Nonogram / Picross Puzzle</text>
+  <text fontSize="10" color="#88aaaa">Fill cells to reveal the hidden picture.</text>
+  <text fontSize="10" color="#88aaaa">Row/column clues tell you how many</text>
+  <text fontSize="10" color="#88aaaa">consecutive filled cells are in each line.</text>
+  <text fontSize="10" color="#88aaaa">"2 3" means a group of 2, gap, then 3.</text>
+  <text fontSize="12" color="#ffaa00" fontWeight="bold">-- BROWSER --</text>
+  <text fontSize="10" color="#88aaaa">Left Click: Fill cell</text>
+  <text fontSize="10" color="#88aaaa">Right Click: Mark X (empty)</text>
+  <text fontSize="10" color="#88aaaa">H: Use hint</text>
+  <text fontSize="10" color="#88aaaa">ESC/P: Pause</text>
+  <text fontSize="12" color="#ffaa00" fontWeight="bold">-- VR --</text>
+  <text fontSize="10" color="#88aaaa">Trigger: Fill cell</text>
+  <text fontSize="10" color="#88aaaa">Grip: Mark X (empty)</text>
+  <text fontSize="10" color="#88aaaa">B: Pause/Resume</text>
+  <text fontSize="12" color="#ffaa00" fontWeight="bold">-- MODES --</text>
+  <text fontSize="9" color="#88aaaa">Campaign: Progress through puzzles</text>
+  <text fontSize="9" color="#88aaaa">Free Play: Choose any puzzle</text>
+  <text fontSize="9" color="#88aaaa">Timed: Beat the clock</text>
+  <text fontSize="9" color="#88aaaa">Zen: No mistakes, no pressure</text>
+  <text fontSize="9" color="#88aaaa">Daily: Same puzzle for everyone</text>
+  <text fontSize="9" color="#88aaaa">Practice: 5x5 grids with hints</text>
+  <text fontSize="9" color="#88aaaa">Speed Run: Fastest total time</text>
+  <text name="btn-back-help" fontSize="12" color="#888888" backgroundColor="#1a1a1a" padding="6" borderRadius="4" width="120" textAlign="center" cursor="pointer">BACK</text>
+</container>
